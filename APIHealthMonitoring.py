@@ -21,4 +21,19 @@ for url in urls:
     
     except requests.RequestException as e :
         print(f"{url} FAILED: {e}")
-        
+
+
+"""
+
+How would you monitor 100 APIs concurrently?
+
+How would you calculate Availability ?
+
+How would you implement retries?
+
+How would you send alerts?
+
+How would you expose metrics to Prometheus?
+
+
+"""
